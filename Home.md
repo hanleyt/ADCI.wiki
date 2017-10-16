@@ -2,7 +2,11 @@
 
 Here are instructions on how to maintain the ADCI website, including:
 1. The database tables
-2. How to update the data in the database tables
+2. How to update the data in the database tables  
+   2.1 Updating Festivals  
+   2.2 Updating Groups  
+   2.3 Updating Nights (i.e. Festival Lineups)  
+   2.4 Updating Results  
 3. How to update what is displayed on the website
 
 ## 1. The database tables
@@ -28,7 +32,7 @@ Firstly, to access the ADCI database:
 * Select the adciie_database
 ![](https://github.com/hanleyt/ADCI/blob/master/wiki/AccessDatabase.gif)
 
-### Updating the Festival data
+### 2.1 Updating Festivals
 * Select the Fesitval table
   * e.g. `ONE_ACT_FESTIVALS_2017` or for three act festivals `FESTIVALS_2017`
 
@@ -41,21 +45,21 @@ Firstly, to access the ADCI database:
 *Note: If an Adjudicator is not available in the dropdown list you will have to add him/her to the Adjudicators table first.
 * TODO -  description of festival table fields and what they correspond to
 
-### Updating the Group data
+### 2.2 Updating Groups
 * Select the Group table
   * e.g. `ONE_ACT_DRAMA_GROUP_2017` or for three act festivals `DRAMA_GROUP_2017`
 
 * Create/Edit/Delete groups in the same manner as the Festival table
   * Note: If a Play is not available in the dropdown list you will have to add it to the plays table first. The two play tables are `ONE_ACT_PLAY` and `PLAY`
 
-### Updating the Nights data (i.e. festival lineups)
+### 2.3 Updating Nights (i.e. Festival Lineups)
 * Select the Nights table
   * e.g. `ONE_ACT_NIGHTS_2017` or for three act festivals `NIGHTS_2017`
 
 * Create/Edit/Delete nights in the same manner as the Festival table
   * Note: Nights are displayed in chronological order. If multiple plays are on the same day, the times must be specified so that they display in correct order.
 
-### Updating the Results data
+### 2.4 Updating Results
 * Select the Results table
   * e.g. `ONE_ACT_FESTIVAL_RESULTS_2017` or for three act festivals `FESTIVAL_RESULTS_2017`
 

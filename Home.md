@@ -24,6 +24,8 @@ Shown below is a diagram of the data model for 2016:
   * You need to fill in the Nights tables as you receive festival lineups
   * You need to fill in the Results table as you receive the festival results
 
+***
+
 ## 2. How to update the data in the database tables
 
 Firstly, to access the ADCI database:
@@ -65,12 +67,16 @@ Firstly, to access the ADCI database:
 
 * Create/Edit/Delete Results in the same manner as the Festival table
 
+***
+
 ## 3. How to update what is displayed on the website
+
+### 3.1 Accessing the static files
 
 The static files for the website can be accessed through the CPanel File Manager, and are located in the public_html directory. 
 ![](https://github.com/hanleyt/ADCI/blob/master/wiki/StaticFiles.gif)
 
-There are 6 html files that make up the 6 tabs on the website. These are as follows:
+There are 6 html files that make up the 6 tabs on the website. These are the only static files you should need to edit. These are as follows:
 1. [index.html](https://github.com/hanleyt/ADCI/blob/master/index.html) - The home page
 2. [festivals.html](https://github.com/hanleyt/ADCI/blob/master/festivals.html)
 3. [results.html](https://github.com/hanleyt/ADCI/blob/master/results.html)
@@ -78,21 +84,36 @@ There are 6 html files that make up the 6 tabs on the website. These are as foll
 5. [contact.html](https://github.com/hanleyt/ADCI/blob/master/contact.html)
 6. [about.html](https://github.com/hanleyt/ADCI/blob/master/about.html)
 
-The pages dynamically created from the database are:
-1. [festivalList.php](https://github.com/hanleyt/ADCI/blob/master/festivalList.php)
-   * Parameters are year and a boolean called oneAct. If the oneAct parameter is left out it defaults to false.
-   * e.g. To display the list of 2017 one act festivals: http://adci.ie/festivalList.php?year=2017&oneAct=true
-2. [festival.php](https://github.com/hanleyt/ADCI/blob/master/festival.php)
-   * Parameters are year, oneAct and name. If the oneAct parameter is left out it defaults to false.
-   * e.g. To show the Clare 3-Act festival for 2017: http://adci.ie/festival.php?name=Clare&year=2017 
-3. [leagueTable.php](https://github.com/hanleyt/ADCI/blob/master/leagueTable.php)
-   * Parameters are 
+Each of the links on the page is created as follows:
 
-`
-<a href="/doc/2017/OneActContacts2017.pdf">
-   <div class="widget">
-     <h5>One-Act Festival Contacts 2017</h5>
-     <img class="aligncenter" src="/img/1ActContactIcon.png" alt="One-Act festival Organisers 2017" width="80" height="80">
-     </div>
-</a>
-`
+<pre><code>
+&lt;a href="/path/to/link/to"&gt;
+   &lt;div class="widget"&gt;
+     &lt;h5&gt;My text to display&lt;/h5&gt;
+     &lt;img class="aligncenter" src="/path/to/icon.png" alt="Display this text if the image fails to load" width="80" height="80"&gt;
+     &lt;/div&gt;
+&lt;/a&gt;
+</pre></code>
+
+There are plenty of examples of all types of these in [archives.html](https://github.com/hanleyt/ADCI/blob/master/archives.html) and [contact.html](https://github.com/hanleyt/ADCI/blob/master/contact.html)
+
+The pages dynamically created from the database are:
+[festivalList.php](https://github.com/hanleyt/ADCI/blob/master/festivalList.php)
+ * Two parameters:
+   1. year
+   2. oneAct. This is a boolean. If left out it defaults to false.
+ * e.g. To display the list of 2017 one act festivals: http://adci.ie/festivalList.php?year=2017&oneAct=true
+
+[festival.php](https://github.com/hanleyt/ADCI/blob/master/festival.php)
+ * Two parameters:
+   1. year
+   2. oneAct. This is a boolean. If left out it defaults to false.
+ * e.g. To show the Clare 3-Act festival for 2017: http://adci.ie/festival.php?name=Clare&year=2017
+
+[leagueTable.php](https://github.com/hanleyt/ADCI/blob/master/leagueTable.php)
+ * Three Parameters
+   1. year
+   2. oneAct - This is a boolean. If left out it defaults to false.
+   3. competition - This parameter must be either Confined or Open
+ * e.g. http://adci.ie/leagueTable.php?year=2016&competition=Confined&oneAct=true
+

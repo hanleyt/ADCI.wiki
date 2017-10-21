@@ -84,7 +84,7 @@ There are 6 html files that make up the 6 tabs on the website. These are the onl
 5. [contact.html](https://github.com/hanleyt/ADCI/blob/master/contact.html)
 6. [about.html](https://github.com/hanleyt/ADCI/blob/master/about.html)
 
-*** 3.2 Creating links on these pages
+### 3.2 Creating links on these pages
 
 Each of the links on the page is created as follows:
 
@@ -103,7 +103,7 @@ You must fill in:
 3. The icon to link to. The icons are located in the img folder in the public_html directory.
 4. The this text to display if the image fails to load. This is optional.
 
-*** 3.3 Linking to dynamically created pages
+### 3.3 Linking to dynamically created pages
 
 There are three pages that dynamically created from the database using php. Parameters must be passed to these pages via the URL.
 
@@ -137,4 +137,8 @@ For example, to link to the 2017 One-Act festivals list:
     &lt;/div&gt;
 &lt;/a&gt;
 </pre></code>
+
+### 3.3 Linking to uploaded documents
+
+The downloadable documents are stored by convention in the doc folder in the public_html folder.
 

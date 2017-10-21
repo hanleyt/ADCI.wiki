@@ -95,25 +95,23 @@ Each of the links on the page is created as follows:
 &lt;/a&gt;
 </pre></code>
 
-There are plenty of examples of all types of these in [archives.html](https://github.com/hanleyt/ADCI/blob/master/archives.html) and [contact.html](https://github.com/hanleyt/ADCI/blob/master/contact.html)
-
 The pages dynamically created from the database are:
 [festivalList.php](https://github.com/hanleyt/ADCI/blob/master/festivalList.php)
  * Two parameters:
    1. year
    2. oneAct. This is a boolean. If left out it defaults to false.
- * e.g. To display the list of 2017 one act festivals: http://adci.ie/festivalList.php?year=2017&oneAct=true
+ * e.g. The URL to list of 2017 one act festivals is http://adci.ie/festivalList.php?year=2017&oneAct=true
 
 [festival.php](https://github.com/hanleyt/ADCI/blob/master/festival.php)
  * Two parameters:
    1. year
    2. oneAct. This is a boolean. If left out it defaults to false.
- * e.g. To show the Clare 3-Act festival for 2017: http://adci.ie/festival.php?name=Clare&year=2017
+ * e.g. The URL to show the Clare 3-Act festival for 2017 is http://adci.ie/festival.php?name=Clare&year=2017
 
 [leagueTable.php](https://github.com/hanleyt/ADCI/blob/master/leagueTable.php)
  * Three Parameters
    1. year
    2. oneAct - This is a boolean. If left out it defaults to false.
    3. competition - This parameter must be either Confined or Open
- * e.g. http://adci.ie/leagueTable.php?year=2016&competition=Confined&oneAct=true
+ * e.g. The URL to show the 2017 1-Act Confined league table is http://adci.ie/leagueTable.php?year=2017&competition=Confined&oneAct=true
 
